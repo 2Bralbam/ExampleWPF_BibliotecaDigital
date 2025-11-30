@@ -1,0 +1,27 @@
+﻿<UserControl x:Class="ExampleWPF.Views.Controls.StartMenu"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:ExampleWPF.Views.Controls"
+             xmlns:vm="clr-namespace:ExampleWPF.Models.ViewModels"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <UserControl.DataContext>
+        <vm:StartMenuViewModel></vm:StartMenuViewModel>
+    </UserControl.DataContext>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        
+        <StackPanel Grid.Column="1" VerticalAlignment="Center">
+            
+            <Label Grid.Row="0" FontSize="22">Bienvenido a nuestra biblioteca digital!</Label>
+            <Button Command="{Binding ShowBuscadorMenuCommand}" Grid.Row="2" FontSize="16">Iniciar gestión</Button>
+            
+        </StackPanel>
+    </Grid>
+</UserControl>
